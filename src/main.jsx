@@ -12,7 +12,7 @@ import { ThemeProvider } from "next-themes";
 ReactDOM.createRoot(document.getElementById("root")).render(
 <ThemeProvider
       attribute="class"
-      defaultTheme="light"
+      defaultTheme="dark"
       enableSystem={false}
     >    <HelmetProvider>
 <Suspense
