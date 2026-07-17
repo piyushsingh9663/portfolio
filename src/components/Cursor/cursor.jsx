@@ -32,6 +32,8 @@ const Cursor = () => {
         damping: 35,
       }}
       className="
+      hidden
+      md:block
       fixed
       top-0
       left-0
